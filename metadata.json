@@ -1,0 +1,5 @@
+{
+  "name": "AI Podcast Generator",
+  "description": "Upload a document, provide a book title, or enter a subject to generate an NPR-style audio podcast with two AI characters discussing the topic.",
+  "requestFramePermissions": []
+}
